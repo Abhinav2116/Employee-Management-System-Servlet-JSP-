@@ -1,0 +1,4 @@
+<footer class="text-center mt-5 mb-3 text-muted">
+    <hr>
+    <p>© 2026 Employee Management System</p>
+</footer>
